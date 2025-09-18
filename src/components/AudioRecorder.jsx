@@ -4,9 +4,9 @@ import Lottie from "lottie-react";
 import { gsap } from "gsap";
 
 // Import animations
-import loadingAnimation from "../assets/loading.json";
-import uploadAnimation from "../assets/upload.json";
-import recordingAnimation from "../assets/recording.json";
+import loadingAnimation from "../assets/Loading.json";
+import uploadAnimation from "../assets/Upload.json";
+import recordingAnimation from "../assets/Recording.json";
 
 const AudioRecorder = () => {
   const [recording, setRecording] = useState(false);
